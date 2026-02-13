@@ -7,18 +7,13 @@
 
 import SwiftUI
 
-struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+struct ContentView: View { //
+    var body: some View { // object body, isi bodynya adalah View
+//        tabview = tab bar at bottom of screen
+        
     }
 }
-
+
 #Preview {
     ContentView()
 }
